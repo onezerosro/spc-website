@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Node (only if a CLI ever adds deps here)
+node_modules/

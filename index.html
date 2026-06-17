@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">SPC — Manažment životného cyklu liekov</title>
+  <meta name="description" data-i18n-attr="content" data-i18n="meta.description"
+        content="SPC riadi celý životný cyklus vašich liekov na Slovensku — od registrácie a vstupu na trh až po farmakovigilanciu a distribúciu." />
+  <meta name="theme-color" content="#0E4D64" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E4D64'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='700' fill='%2319B39B' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts (graceful fallback to system fonts when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="SPC">
+        <svg class="brand__mark" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="10" fill="var(--c-primary)"/>
+          <path d="M20 9 a11 11 0 1 1 -11 11" fill="none" stroke="var(--c-accent)" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="20" cy="9" r="2.6" fill="var(--c-accent)"/>
+          <text x="20" y="25" font-family="Sora, sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">SPC</text>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">SPC</span>
+          <span class="brand__tag" data-i18n="brand.tagline">Pharma Lifecycle Management</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#about" data-i18n="nav.about">O nás</a>
+        <a href="#services" data-i18n="nav.services">Služby</a>
+        <a href="#process" data-i18n="nav.process">Životný cyklus</a>
+        <a href="#why" data-i18n="nav.why">Prečo SPC</a>
+        <a href="#sectors" data-i18n="nav.sectors">Pre koho</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Language"></div>
+        <a href="#contact" class="btn btn--primary btn--sm" data-i18n="nav.cta">Konzultácia</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow eyebrow--light reveal" data-i18n="hero.eyebrow">Manažment životného cyklu liekov</p>
+        <h1 class="hero__title reveal" data-i18n="hero.title">Váš lokálny partner pre uvedenie liekov na trh</h1>
+        <p class="hero__subtitle reveal" data-i18n="hero.subtitle">
+          SPC riadi celý životný cyklus vašich liekov na Slovensku — od registrácie a vstupu na trh
+          až po farmakovigilanciu a distribúciu. Jeden dôveryhodný partner, plný súlad s lokálnou legislatívou.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#contact" class="btn btn--primary" data-i18n="hero.ctaPrimary">Dohodnúť konzultáciu</a>
+          <a href="#services" class="btn btn--ghost" data-i18n="hero.ctaSecondary">Naše služby</a>
+        </div>
+
+        <div class="hero__stats reveal">
+          <div class="stat">
+            <span class="stat__value" data-i18n="hero.stats.0.value">200+</span>
+            <span class="stat__label" data-i18n="hero.stats.0.label">spravovaných registrácií liekov</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value" data-i18n="hero.stats.1.value">100%</span>
+            <span class="stat__label" data-i18n="hero.stats.1.label">súlad s lokálnou legislatívou</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value" data-i18n="hero.stats.2.value">24/7</span>
+            <span class="stat__label" data-i18n="hero.stats.2.label">pokrytie farmakovigilancie</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST BAR ============ -->
+    <section class="trust">
+      <div class="container">
+        <p class="trust__label" data-i18n="trust.label">Pracujeme v súlade so štandardmi, na ktorých záleží</p>
+        <ul class="trust__list">
+          <li data-i18n="trust.items.0">ŠÚKL</li>
+          <li data-i18n="trust.items.1">EMA</li>
+          <li data-i18n="trust.items.2">EU GMP</li>
+          <li data-i18n="trust.items.3">EU GDP</li>
+          <li data-i18n="trust.items.4">GVP</li>
+          <li data-i18n="trust.items.5">ISO 9001</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about__grid">
+        <div class="about__main reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">Kto sme</p>
+          <h2 class="section__title" data-i18n="about.title">Dedikovaný partner pre životný cyklus liekov na slovenskom trhu</h2>
+          <p class="lead" data-i18n="about.lead">
+            SPC je outsourcingový partner, ktorý preberá zodpovednosť za celý životný cyklus liekov na národnom trhu —
+            aby sa výrobcovia a držitelia registrácie mohli sústrediť na vedu a svoju globálnu stratégiu.
+          </p>
+          <p data-i18n="about.p1">
+            Vstup na nový trh a jeho udržanie znamená desiatky regulačných, kvalitatívnych a administratívnych
+            povinností. My ich preberáme za vás a meníme komplexnosť na predvídateľný, riadený proces.
+          </p>
+          <p data-i18n="about.p2">
+            Náš lokálny tím funguje ako vaše jednotné kontaktné miesto pre všetky aktivity v krajine — od úradov
+            cez kvalitu až po distribúciu.
+          </p>
+        </div>
+        <aside class="about__panel reveal">
+          <h3 class="about__panelTitle" data-i18n="about.panelTitle">Čo preberáme za vás</h3>
+          <ul class="checklist">
+            <li data-i18n="about.points.0">Jednotné kontaktné miesto pre všetky lokálne aktivity</li>
+            <li data-i18n="about.points.1">Dôkladná znalosť procesov ŠÚKL a EÚ</li>
+            <li data-i18n="about.points.2">Škálovateľná podpora — od jedného lieku po celé portfólio</li>
+            <li data-i18n="about.points.3">Transparentný reporting a kompletná auditná stopa</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="services.eyebrow">Naše služby</p>
+          <h2 class="section__title" data-i18n="services.title">Kompletné pokrytie životného cyklu lieku</h2>
+          <p class="section__subtitle" data-i18n="services.subtitle">
+            Od prvej regulačnej stratégie až po stiahnutie z trhu — pod jednou strechou.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M5 3h9l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M9 13l2 2 4-4"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.0.title">Regulačné záležitosti a registrácia</h3>
+            <p class="card__desc" data-i18n="services.items.0.desc">Registrácia liekov, zmeny, predĺženia a údržba registrácie národnou, MRP/DCP aj centralizovanou (EMA) procedúrou.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.1.title">Vstup na trh a úhrady</h3>
+            <p class="card__desc" data-i18n="services.items.1.desc">Cenotvorba, kategorizácia a žiadosti o úhradu na Ministerstve zdravotníctva SR vrátane HTA a stratégie voči platcom.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2 5 4-12 2 7h6"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.2.title">Farmakovigilancia</h3>
+            <p class="card__desc" data-i18n="services.items.2.desc">Lokálny QPPV, spracovanie hlásení, PSUR/PBRER, manažment signálov a hlásenia bezpečnosti pre ŠÚKL a EudraVigilance.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.3.title">Kvalita a súlad (GxP)</h3>
+            <p class="card__desc" data-i18n="services.items.3.desc">Dohľad nad SVP/SDP, podpora prepúšťania šarží, dohody o kvalite, manažment odchýlok a CAPA.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.4.title">Lokálne zastúpenie (služby DRR)</h3>
+            <p class="card__desc" data-i18n="services.items.4.desc">Pôsobíme ako váš lokálny zástupca a regulačný kontakt, komunikujeme s úradmi a vedieme úradnú korešpondenciu.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v6.5L5 17a3 3 0 0 0 2.6 4.5h8.8A3 3 0 0 0 19 17l-5-8.5V2"/><path d="M8.5 2h7"/><path d="M7 14h10"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.5.title">Medicínske a vedecké záležitosti</h3>
+            <p class="card__desc" data-i18n="services.items.5.desc">Lekárske informácie, vedecká podpora, lokálne označovanie, preklady a kontrola SPC/PIL.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 3h13v13H1z"/><path d="M14 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="17.5" cy="18.5" r="2"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.6.title">Dodávateľský reťazec a distribúcia</h3>
+            <p class="card__desc" data-i18n="services.items.6.desc">Import, prepúšťanie, serializácia, koordinácia distribúcie a manažment výpadkov v rámci krajiny.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6"/><path d="M10 2v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V2"/><path d="M7.5 14h9"/></svg>
+            </div>
+            <h3 class="card__title" data-i18n="services.items.7.title">Podpora klinických skúšaní</h3>
+            <p class="card__desc" data-i18n="services.items.7.desc">Lokálne zastúpenie zadávateľa, regulačné a etické podania a koordinácia pracovísk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS / LIFECYCLE ============ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="process.eyebrow">Životný cyklus lieku</p>
+          <h2 class="section__title" data-i18n="process.title">Jeden riadený proces, od stratégie po optimalizáciu</h2>
+          <p class="section__subtitle" data-i18n="process.subtitle">
+            Vediem vás každou fázou — vy si zachovávate prehľad a kontrolu.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__num">01</span>
+            <h3 class="timeline__title" data-i18n="process.steps.0.title">Stratégia a plánovanie</h3>
+            <p class="timeline__desc" data-i18n="process.steps.0.desc">Zmapujeme regulačnú a trhovú cestu vášho lieku v danej krajine.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__num">02</span>
+            <h3 class="timeline__title" data-i18n="process.steps.1.title">Registrácia</h3>
+            <p class="timeline__desc" data-i18n="process.steps.1.desc">Pripravíme a podáme dokumentáciu a zabezpečíme registráciu lieku.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__num">03</span>
+            <h3 class="timeline__title" data-i18n="process.steps.2.title">Vstup na trh</h3>
+            <p class="timeline__desc" data-i18n="process.steps.2.desc">Zabezpečíme cenu a úhradu, aby sa liek dostal k pacientom.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__num">04</span>
+            <h3 class="timeline__title" data-i18n="process.steps.3.title">Uvedenie a distribúcia</h3>
+            <p class="timeline__desc" data-i18n="process.steps.3.desc">Koordinujeme import, prepúšťanie a komerčné uvedenie.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__num">05</span>
+            <h3 class="timeline__title" data-i18n="process.steps.4.title">Údržba a farmakovigilancia</h3>
+            <p class="timeline__desc" data-i18n="process.steps.4.desc">Udržiavame liek v súlade — zmeny, predĺženia, farmakovigilancia.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__num">06</span>
+            <h3 class="timeline__title" data-i18n="process.steps.5.title">Optimalizácia životného cyklu</h3>
+            <p class="timeline__desc" data-i18n="process.steps.5.desc">Riadime rozšírenia radu, prevody registrácií a prípadné stiahnutie z trhu.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section section--dark" id="why">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--light" data-i18n="why.eyebrow">Prečo SPC</p>
+          <h2 class="section__title" data-i18n="why.title">Predvídateľnosť, súlad a jediný partner</h2>
+          <p class="section__subtitle" data-i18n="why.subtitle">
+            Dôvody, prečo nám výrobcovia liekov zverujú svoj národný trh.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="feature reveal">
+            <h3 class="feature__title" data-i18n="why.items.0.title">Komplexná zodpovednosť</h3>
+            <p class="feature__desc" data-i18n="why.items.0.desc">Jeden partner pre celý životný cyklus lieku — bez delených kompetencií.</p>
+          </div>
+          <div class="feature reveal">
+            <h3 class="feature__title" data-i18n="why.items.1.title">Lokálna expertíza, európsky rozhľad</h3>
+            <p class="feature__desc" data-i18n="why.items.1.desc">Plynule sa orientujeme v procesoch ŠÚKL aj EMA.</p>
+          </div>
+          <div class="feature reveal">
+            <h3 class="feature__title" data-i18n="why.items.2.title">Súlad od základu</h3>
+            <p class="feature__desc" data-i18n="why.items.2.desc">GxP, GVP, GDP a kompletná auditná stopa v každom kroku.</p>
+          </div>
+          <div class="feature reveal">
+            <h3 class="feature__title" data-i18n="why.items.3.title">Flexibilita a škálovateľnosť</h3>
+            <p class="feature__desc" data-i18n="why.items.3.desc">Platíte len za to, čo potrebujete — od jedného lieku po celé portfólio.</p>
+          </div>
+          <div class="feature reveal">
+            <h3 class="feature__title" data-i18n="why.items.4.title">Rýchlosť na trh</h3>
+            <p class="feature__desc" data-i18n="why.items.4.desc">Overené a predvídateľné časové plány bez prekvapení.</p>
+          </div>
+          <div class="feature reveal">
+            <h3 class="feature__title" data-i18n="why.items.5.title">Transparentnosť</h3>
+            <p class="feature__desc" data-i18n="why.items.5.desc">Prehľadný reporting a jasné KPI počas celej spolupráce.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTORS ============ -->
+    <section class="section" id="sectors">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="sectors.eyebrow">Pre koho</p>
+          <h2 class="section__title" data-i18n="sectors.title">Komu pomáhame uspieť na trhu</h2>
+          <p class="section__subtitle" data-i18n="sectors.subtitle">
+            Od globálnych výrobcov po začínajúce biotech spoločnosti.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="sector reveal">
+            <h3 class="sector__title" data-i18n="sectors.items.0.title">Originálne (inovatívne) lieky</h3>
+            <p class="sector__desc" data-i18n="sectors.items.0.desc">Uvedenie nových molekúl s plnou regulačnou a trhovou podporou.</p>
+          </div>
+          <div class="sector reveal">
+            <h3 class="sector__title" data-i18n="sectors.items.1.title">Generiká a biosimilars</h3>
+            <p class="sector__desc" data-i18n="sectors.items.1.desc">Efektívna registrácia a údržba rozsiahlych portfólií.</p>
+          </div>
+          <div class="sector reveal">
+            <h3 class="sector__title" data-i18n="sectors.items.2.title">Voľnopredajné lieky (OTC)</h3>
+            <p class="sector__desc" data-i18n="sectors.items.2.desc">Samoliečba, doplnky a switch z Rx na OTC.</p>
+          </div>
+          <div class="sector reveal">
+            <h3 class="sector__title" data-i18n="sectors.items.3.title">Zdravotnícke pomôcky</h3>
+            <p class="sector__desc" data-i18n="sectors.items.3.desc">Súlad s MDR/IVDR a notifikácie na národnej úrovni.</p>
+          </div>
+          <div class="sector reveal">
+            <h3 class="sector__title" data-i18n="sectors.items.4.title">Biotech a začínajúce spoločnosti</h3>
+            <p class="sector__desc" data-i18n="sectors.items.4.desc">Prvý vstup na trh bez budovania vlastnej lokálnej infraštruktúry.</p>
+          </div>
+          <div class="sector reveal">
+            <h3 class="sector__title" data-i18n="sectors.items.5.title">Veterinárne lieky</h3>
+            <p class="sector__desc" data-i18n="sectors.items.5.desc">Registrácia a dohľad podľa veterinárnej legislatívy EÚ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPLIANCE ============ -->
+    <section class="section section--alt" id="compliance">
+      <div class="container compliance__grid">
+        <div class="compliance__intro reveal">
+          <p class="eyebrow" data-i18n="compliance.eyebrow">Súlad a štandardy</p>
+          <h2 class="section__title" data-i18n="compliance.title">Postavené na regulačnej dôslednosti</h2>
+          <p class="lead" data-i18n="compliance.text">
+            Každý liek, ktorý spravujeme, vedieme v plnom súlade s národnou a európskou legislatívou.
+            Pre ďalšie krajiny prispôsobujeme procesy miestnemu regulačnému úradu a jazykovým požiadavkám.
+          </p>
+        </div>
+        <div class="compliance__list reveal">
+          <div class="reg">
+            <span class="reg__name" data-i18n="compliance.items.0.name">ŠÚKL</span>
+            <span class="reg__desc" data-i18n="compliance.items.0.desc">Štátny ústav pre kontrolu liečiv — národný regulačný úrad pre lieky.</span>
+          </div>
+          <div class="reg">
+            <span class="reg__name" data-i18n="compliance.items.1.name">EMA</span>
+            <span class="reg__desc" data-i18n="compliance.items.1.desc">Európska agentúra pre lieky — centralizované procedúry EÚ.</span>
+          </div>
+          <div class="reg">
+            <span class="reg__name" data-i18n="compliance.items.2.name">EU GMP</span>
+            <span class="reg__desc" data-i18n="compliance.items.2.desc">Správna výrobná prax (SVP).</span>
+          </div>
+          <div class="reg">
+            <span class="reg__name" data-i18n="compliance.items.3.name">EU GDP</span>
+            <span class="reg__desc" data-i18n="compliance.items.3.desc">Správna distribučná prax (SDP).</span>
+          </div>
+          <div class="reg">
+            <span class="reg__name" data-i18n="compliance.items.4.name">GVP</span>
+            <span class="reg__desc" data-i18n="compliance.items.4.desc">Správna farmakovigilančná prax.</span>
+          </div>
+          <div class="reg">
+            <span class="reg__name" data-i18n="compliance.items.5.name">ISO 9001 · GDPR</span>
+            <span class="reg__desc" data-i18n="compliance.items.5.desc">Systém manažérstva kvality a ochrana osobných údajov.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="ctaband">
+      <div class="container ctaband__inner reveal">
+        <div>
+          <h2 class="ctaband__title" data-i18n="cta.title">Pripravení uviesť svoj liek na slovenský trh?</h2>
+          <p class="ctaband__text" data-i18n="cta.text">Vytvorme spolu súladnú a predvídateľnú cestu k uvedeniu.</p>
+        </div>
+        <a href="#contact" class="btn btn--primary btn--lg" data-i18n="cta.button">Kontaktujte nás</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Kontakt</p>
+          <h2 class="section__title" data-i18n="contact.title">Spojme sa</h2>
+          <p class="section__subtitle" data-i18n="contact.subtitle">
+            Povedzte nám o svojom produkte a my navrhneme cestu na trh.
+          </p>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__label" data-i18n="contact.addressLabel">Adresa</span>
+              <span class="contact__value" data-i18n="contact.address">Eurovea, 811 02 Bratislava, Slovensko</span>
+            </li>
+            <li>
+              <span class="contact__label" data-i18n="contact.phoneLabel">Telefón</span>
+              <a class="contact__value" href="tel:+421212345678" data-i18n="contact.phone">+421 2 1234 5678</a>
+            </li>
+            <li>
+              <span class="contact__label" data-i18n="contact.emailLabel">E-mail</span>
+              <a class="contact__value" href="mailto:info@spc-pharma.sk" data-i18n="contact.email">info@spc-pharma.sk</a>
+            </li>
+            <li>
+              <span class="contact__label" data-i18n="contact.hoursLabel">Otváracie hodiny</span>
+              <span class="contact__value" data-i18n="contact.hours">Po – Pi, 9:00 – 17:00</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cf-name" data-i18n="contact.form.name">Meno</label>
+            <input id="cf-name" name="name" type="text" required
+                   data-i18n-attr="placeholder" data-i18n="contact.form.namePh" placeholder="Vaše meno" />
+          </div>
+          <div class="field">
+            <label for="cf-email" data-i18n="contact.form.email">E-mail</label>
+            <input id="cf-email" name="email" type="email" required
+                   data-i18n-attr="placeholder" data-i18n="contact.form.emailPh" placeholder="vy@spolocnost.sk" />
+          </div>
+          <div class="field">
+            <label for="cf-company" data-i18n="contact.form.company">Spoločnosť</label>
+            <input id="cf-company" name="company" type="text"
+                   data-i18n-attr="placeholder" data-i18n="contact.form.companyPh" placeholder="Názov spoločnosti" />
+          </div>
+          <div class="field">
+            <label for="cf-message" data-i18n="contact.form.message">Správa</label>
+            <textarea id="cf-message" name="message" rows="4" required
+                      data-i18n-attr="placeholder" data-i18n="contact.form.messagePh" placeholder="Ako vám môžeme pomôcť?"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block" data-i18n="contact.form.submit">Odoslať správu</button>
+          <p class="form__success" id="formSuccess" hidden data-i18n="contact.form.success">Ďakujeme. Ozveme sa vám čo najskôr.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="brand__name brand__name--light">SPC</span>
+        <p class="footer__tagline" data-i18n="footer.tagline">Komplexný manažment životného cyklu liekov pre národný trh.</p>
+        <div class="lang-switch lang-switch--footer" id="langSwitchFooter" role="group" aria-label="Language"></div>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.colServicesTitle">Služby</h4>
+        <a href="#services" data-i18n="services.items.0.title">Regulačné záležitosti a registrácia</a>
+        <a href="#services" data-i18n="services.items.1.title">Vstup na trh a úhrady</a>
+        <a href="#services" data-i18n="services.items.2.title">Farmakovigilancia</a>
+        <a href="#services" data-i18n="services.items.3.title">Kvalita a súlad (GxP)</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.colCompanyTitle">Spoločnosť</h4>
+        <a href="#about" data-i18n="nav.about">O nás</a>
+        <a href="#process" data-i18n="nav.process">Životný cyklus</a>
+        <a href="#why" data-i18n="nav.why">Prečo SPC</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.colContactTitle">Kontakt</h4>
+        <a href="mailto:info@spc-pharma.sk" data-i18n="contact.email">info@spc-pharma.sk</a>
+        <a href="tel:+421212345678" data-i18n="contact.phone">+421 2 1234 5678</a>
+        <span class="footer__muted" data-i18n="contact.address">Eurovea, 811 02 Bratislava, Slovensko</span>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> SPC. <span data-i18n="footer.rights">Všetky práva vyhradené.</span></span>
+      <span class="footer__note" data-i18n="footer.note">SPC je pracovný názov projektu.</span>
+    </div>
+  </footer>
+
+  <!-- Locale data: add a new market by adding one file here -->
+  <script src="locales/sk.js"></script>
+  <script src="locales/en.js"></script>
+  <!-- i18n engine + interactions -->
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
